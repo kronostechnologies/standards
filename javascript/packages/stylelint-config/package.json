@@ -41,7 +41,7 @@
     "stylelint-sarif-formatter": "~1.0.7"
   },
   "devDependencies": {
-    "stylelint": "~18.0.0"
+    "stylelint": "~18.1.0"
   },
   "peerDependencies": {
     "postcss": "^8",
