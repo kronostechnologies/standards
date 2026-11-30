@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.2](https://github.com/kronostechnologies/standards/compare/stylelint-config@v6.0.1...stylelint-config@v6.0.2) (2026-11-30)
+
+
+### Dependencies updates
+
+* Update Yarn minors and patches ([#902](https://github.com/kronostechnologies/standards/issues/902)) ([ec667ee](https://github.com/kronostechnologies/standards/commit/ec667eec361efd603a27795cb480d9731911b1b0))
+
 ## [6.0.1](https://github.com/kronostechnologies/standards/compare/stylelint-config@v6.0.0...stylelint-config@v6.0.1) (2026-11-26)
 
 
