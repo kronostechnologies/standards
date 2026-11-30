@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/kronostechnologies/standards/compare/webpack-config@v2.0.0...webpack-config@v2.0.1) (2026-11-30)
+
+
+### Dependencies updates
+
+* Update Yarn minors and patches ([#902](https://github.com/kronostechnologies/standards/issues/902)) ([ec667ee](https://github.com/kronostechnologies/standards/commit/ec667eec361efd603a27795cb480d9731911b1b0))
+
 ## [2.0.0](https://github.com/kronostechnologies/standards/compare/webpack-config@v1.1.8...webpack-config@v2.0.0) (2026-11-24)
 
 
