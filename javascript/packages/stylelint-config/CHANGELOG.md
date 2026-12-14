@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.0.3](https://github.com/kronostechnologies/standards/compare/stylelint-config@v6.0.2...stylelint-config@v6.0.3) (2026-12-14)
+
+
+### Dependencies updates
+
+* Update dependency stylelint-order to v9 ([#906](https://github.com/kronostechnologies/standards/issues/906)) ([8f3ec1b](https://github.com/kronostechnologies/standards/commit/8f3ec1bf79b465122c2b3da32d8030a1efb0f75c))
+* Update Yarn minors and patches ([#909](https://github.com/kronostechnologies/standards/issues/909)) ([bdca094](https://github.com/kronostechnologies/standards/commit/bdca09420c6cc3a7b4ea234d5a85706922762d3f))
+
 ## [6.0.2](https://github.com/kronostechnologies/standards/compare/stylelint-config@v6.0.1...stylelint-config@v6.0.2) (2026-11-30)
 
 
