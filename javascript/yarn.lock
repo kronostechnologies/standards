@@ -428,7 +428,7 @@ __metadata:
     "@equisoft/eslint-config-typescript": "workspace:*"
     "@equisoft/typescript-config": "workspace:*"
     "@microsoft/eslint-formatter-sarif": "npm:3.1.0"
-    "@stylistic/eslint-plugin": "npm:6.0.1"
+    "@stylistic/eslint-plugin": "npm:6.0.2"
     "@types/node": "npm:26.6.11"
     "@typescript-eslint/eslint-plugin": "npm:8.74.0"
     "@typescript-eslint/parser": "npm:8.74.0"
@@ -627,9 +627,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@stylistic/eslint-plugin@npm:6.0.1, @stylistic/eslint-plugin@npm:^6.0.0":
-  version: 6.0.1
-  resolution: "@stylistic/eslint-plugin@npm:6.0.1"
+"@stylistic/eslint-plugin@npm:6.0.2, @stylistic/eslint-plugin@npm:^6.0.0":
+  version: 6.0.2
+  resolution: "@stylistic/eslint-plugin@npm:6.0.2"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.10.1"
     "@typescript-eslint/types": "npm:^8.72.2"
@@ -644,7 +644,7 @@ __metadata:
       optional: true
     oxlint:
       optional: true
-  checksum: 10c0/0a52be780f60997a83291a6da6d9c1bbd2e54c2d00b8929e27dd38d5565a8d621786994eec2a58b86aa3e0c7c10815180b5e2ff817a51b5386636cf26ebfd502
+  checksum: 10c0/cd5e44c45d2db093d7e6cb85aa81adebaadfb39fda021ef8fb13f7ad78538de786458d87ea39907b923a69bea9205648313e55008a68c6b7546a9a5842f3a41a
   languageName: node
   linkType: hard
 
