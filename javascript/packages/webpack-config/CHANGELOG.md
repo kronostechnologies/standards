@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.3](https://github.com/kronostechnologies/standards/compare/webpack-config@v2.0.2...webpack-config@v2.0.3) (2026-12-15)
+
+
+### Dependencies updates
+
+* Update dependency @stylistic/eslint-plugin ([#915](https://github.com/kronostechnologies/standards/issues/915)) ([52ffd61](https://github.com/kronostechnologies/standards/commit/52ffd6134d5866e48bc1e25d612151243ad0b7a3))
+* Update Yarn minors and patches ([#909](https://github.com/kronostechnologies/standards/issues/909)) ([bdca094](https://github.com/kronostechnologies/standards/commit/bdca09420c6cc3a7b4ea234d5a85706922762d3f))
+
 ## [2.0.2](https://github.com/kronostechnologies/standards/compare/webpack-config@v2.0.1...webpack-config@v2.0.2) (2026-12-07)
 
 
