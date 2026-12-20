@@ -30,10 +30,10 @@
     "@equisoft/eslint-config-typescript": "workspace:*",
     "@equisoft/typescript-config": "workspace:*",
     "@microsoft/eslint-formatter-sarif": "3.1.0",
-    "@stylistic/eslint-plugin": "6.0.2",
-    "@types/node": "26.6.11",
-    "@typescript-eslint/eslint-plugin": "8.74.0",
-    "@typescript-eslint/parser": "8.74.0",
+    "@stylistic/eslint-plugin": "6.1.0",
+    "@types/node": "26.6.12",
+    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/parser": "8.75.0",
     "eslint": "8.57.1",
     "eslint-import-resolver-node": "0.4.0",
     "eslint-import-resolver-typescript": "4.4.6",
@@ -44,7 +44,7 @@
     "tapable": "2.3.6",
     "typescript": "6.0.3",
     "webpack": "5.113.0",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   },
   "peerDependencies": {
     "html-webpack-plugin": "^5.0.0",
